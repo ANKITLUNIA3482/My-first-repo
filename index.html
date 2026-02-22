@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For You Smara ❤️</title>
+<style>
+body{
+margin:0;
+font-family:'Poppins',sans-serif;
+background:linear-gradient(135deg,#ff8fcf,#ffb6e6,#ffd1f2);
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+.card{
+background:white;
+padding:35px;
+border-radius:25px;
+max-width:650px;
+box-shadow:0 0 25px rgba(0,0,0,0.15);
+}
+h1{color:#ff2e78;font-size:32px;}
+p{font-size:20px;color:#444;line-height:1.6;}
+button{
+padding:15px 35px;
+border:none;
+border-radius:12px;
+font-size:20px;
+cursor:pointer;
+background:#ff2e78;
+color:white;
+margin-top:20px;
+transition:0.3s;
+}
+button:hover{
+transform:scale(1.07);
+}
+</style>
+</head>
+<body>
+<div class="card">
+<h1>For You, Smara ❤️</h1>
+<p>
+Smara… kuch log zindagi me bas ek baar milte hain  
+aur phir dil unhi ka ho jaata hai.  
+Tumhari smile, tumhari sweetness… sab kuch Ankit ko complete karta hai.  
+<br><br>
+This is for you… with all my heart 💖
+</p>
+
+<h2 style="color:#ff2e78;">Will you be mine forever? 💍</h2>
+
+<button onclick="yes()">YES</button>
+<button onclick="no()">NO</button>
+
+<script>
+function yes(){
+    alert('YAY!!! I knew you would say YES ❤️');
+}
+
+function no(){
+    alert('Nahi yaar… please yes bolo na 😭');
+    setTimeout(()=>{ window.location.reload(); },800);
+}
+</script>
+
+</div>
+</body>
+</html>
